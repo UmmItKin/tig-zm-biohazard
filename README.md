@@ -2,11 +2,9 @@
 
 > 重現當年經典 **[TiGservers.com] CS1.6 伺服系列：【#7 喪屍場】** 的 100% 還原專案。
 
-呢個 repo 為咗重現當年喺 TiG 玩 CS1.6 喪屍場嘅回憶而生。目標係 **100% copy** 當年嘅玩法、模式、Model、音效同所有細節。TiG 當年係用繁體中文 + 香港話，所以呢份 README 都會用繁體中文（香港）寫，Codebase 本身保持英文。
+呢個 repo 為咗重現當年喺 TiG 玩 CS1.6 喪屍場嘅回憶而生。目標係 **100% copy** 當年嘅玩法、模式、Model、音效同所有細節。
 
-> ⚠️ **重要：專案仲喺度籌備緊（still under planning）。** 大部分玩法仲未完成，詳見 [TODO.md](./TODO.md)。
-
----
+**重要：專案仲喺度籌備緊（still under planning）。** 大部分玩法仲未完成，詳見 [TODO.md](./TODO.md)。
 
 ## 點樣用（Usage）
 
@@ -20,8 +18,6 @@
 ```shell
 ./hlds_run -game cstrike +map de_dust2 +maxplayers 32 -insecure
 ```
-
----
 
 ## 模式簡介（Mode Introduction）
 
@@ -58,8 +54,6 @@
 - Shotgun
 - 三種特製彈藥：冰彈、火彈、光彈（Flash）
 
----
-
 ## 專案結構（Project Structure）
 
 ```
@@ -80,8 +74,6 @@ cstrike/
 ```
 
 > 完整功能進度（邊啲已寫、邊啲未寫）請睇 [TODO.md](./TODO.md)。
-
----
 
 ## 參考資料（Reference）
 
