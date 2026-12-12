@@ -1,22 +1,24 @@
 /*================================================================================
 
 	------------------------------------------
-	-*- [ZP] Class: Leaders Leon & Claire -*-
+	-*- [ZP] Class: Human Leaders & Supporter -*-
 	------------------------------------------
 
-	Human leader classes from TODO.md: Leon 600 HP, Claire 500 HP.
-	The reference trailer shows 450 HP on a leader, which matches neither.
-	Pistols, grenade ammo and the armor defaults (Leon 500 AP, Claire 600 AP)
-	are not set here.
+	Human classes: Leon 600 HP and Claire 500 HP (TODO.md), plus the
+	"Immune Leader" (450 HP, shown in the trailer) and the "Special Forces
+	Supporter" (350 HP, guess). Pistols, grenade ammo and armor defaults are
+	not set here.
 
 ================================================================================*/
 
 #include <amxmodx>
 #include <zp50_class_human>
 
-// ponytail: HP from TODO.md; the trailer shows 450 on a leader. Tune it.
+// Tuning. Trailer shows 450 on an Immune Leader; 350 for the Supporter is a guess.
 #define LEON_HEALTH 600
 #define CLAIRE_HEALTH 500
+#define IMMUNE_HEALTH 450
+#define SUPPORTER_HEALTH 350
 #define LEADER_SPEED 1.0
 #define LEADER_GRAVITY 1.0
 
@@ -24,16 +26,22 @@ new const leon_name[] = "RPD Leon Kennedy"
 new const leon_info[] = "600 HP, frost/fire/flash"
 new const claire_name[] = "Claire Redfield"
 new const claire_info[] = "500 HP, frost/fire/flash"
+new const immune_name[] = "Immune Leader"
+new const immune_info[] = "450 HP"
+new const supporter_name[] = "Special Forces Supporter"
+new const supporter_info[] = "350 HP"
 
-new g_hclass_leon, g_hclass_claire
+new g_hclass_leon, g_hclass_claire, g_hclass_immune, g_hclass_supporter
 
 public plugin_init()
 {
-	register_plugin("[ZP] Class: Leaders Leon & Claire", "1.0", "TIG")
+	register_plugin("[ZP] Class: Human Leaders & Supporter", "1.0", "TIG")
 }
 
 public plugin_precache()
 {
 	g_hclass_leon = zp_class_human_register(leon_name, leon_info, LEON_HEALTH, LEADER_SPEED, LEADER_GRAVITY)
 	g_hclass_claire = zp_class_human_register(claire_name, claire_info, CLAIRE_HEALTH, LEADER_SPEED, LEADER_GRAVITY)
+	g_hclass_immune = zp_class_human_register(immune_name, immune_info, IMMUNE_HEALTH, LEADER_SPEED, LEADER_GRAVITY)
+	g_hclass_supporter = zp_class_human_register(supporter_name, supporter_info, SUPPORTER_HEALTH, LEADER_SPEED, LEADER_GRAVITY)
 }
