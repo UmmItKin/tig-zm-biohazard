@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## What this is
 
-A 100% restoration of the classic **[TiGservers.com] CS1.6 #7 喪屍場** (Zombie Biohazard) server. Built on **AMXX 1.9.0** + **Zombie Plague 5.0 (patched)**. README and TODO are in English; **all code, comments, identifiers, and config stay in English** — match the surrounding file.
+A 100% restoration of the classic **[TiGservers.com] CS1.6 #11 喪屍場** (ZM|biohazard) server, as shown in the reference trailer. Built on **AMXX 1.9.0** + **Zombie Plague 5.0 (patched)**. README and TODO are in English; **all code, comments, identifiers, and config stay in English** — match the surrounding file.
 
 Status: planning / partial. Most gameplay is unwritten — `TODO.md` is the source of truth for what exists vs. what's planned.
 

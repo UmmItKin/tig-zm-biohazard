@@ -1,6 +1,8 @@
 # TIG — CS 1.6 Zombie Biohazard Restoration Project
 
-> A **100% restoration** of the classic **[TiGservers.com] CS 1.6 server series: #7 Zombie Field (喪屍場)**.
+> A **100% restoration** of the classic **[TiGservers.com] CS 1.6 server series: #11 Zombie Field (喪屍場, ZM|biohazard)**.
+
+Reference server (from the trailer [Rtwg6HNA-qw](https://www.youtube.com/watch?v=Rtwg6HNA-qw)): `ZM|biohazard` at `hk1.tig.hk:27021`, map `zm_toxic_house`, music "biohazard".
 
 This repo exists to recreate the memories of playing the CS 1.6 Zombie Field server at TiG. The goal is to **copy 100%** of the original gameplay, modes, models, sounds and every detail.
 
