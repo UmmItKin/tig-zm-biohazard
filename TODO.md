@@ -1,100 +1,121 @@
 # TODO
 
-## 現有功能
+## Implemented
 
-- [x] 燃燒彈 (Dynamic Light 效果)
-- [x] 冰彈 (Dynamic Light 效果)
-- [x] HP 100, HP 300 (藍色 Screen fadeout) 
-- [x] AP 100 (綠色 Screen fadeout)
-- [x] 彈屍扣甲
+- [x] Fire grenade (Dynamic Light effect)
+- [x] Frost grenade (Dynamic Light effect)
+- [x] HP 100, HP 300 (blue screen fade)
+- [x] AP 100 (green screen fade)
+- [x] Infection bomb: zombie hits drain armor
 
-## 未有功能
+## Not implemented
 
-未寫 ...
+Not written yet ...
 
 ### Human
 
-- [ ] 跌落地下扣血聲
-- [ ] 把刀右鍵可以擊退屍仔
-- [ ] 換彈會有 RELOADING 聲 (L4D2 ?)
+- [ ] Fall damage sound
+- [ ] Right-click knife knocks back zombies
+- [ ] Reload plays a RELOADING sound (L4D2?)
 
-### 男 Leader Leon 
+### Male Leader: Leon
 
-- [ ] 手槍一槍殺死屍仔
-- [ ] 預設滿血狀態係 600 HP
-- [ ] 預設滿甲狀態係 500 AP
-- [ ] 跌落地下減血聲 (男)
-- [ ] 送火彈，冰彈，光彈
-- [ ] 火彈可以冰到 Nemesis同 G-Monster
-- [ ] 把刀右鍵可以擊退任何喪屍
+- [ ] Pistol kills a zombie in one shot
+- [ ] Default full HP is 600
+- [ ] Default full armor is 500 AP
+- [ ] Fall damage sound (male)
+- [ ] Gives fire, frost and flash grenades
+- [ ] Fire grenade can freeze Nemesis and G-Monster (text says "fire"; probably meant "frost", confirm)
+- [ ] Right-click knife knocks back any zombie
 
-### 女 Leader Claire
+### Female Leader: Claire
 
-- [ ] 手槍一槍殺死屍仔
-- [ ] 預設滿血狀態係 500 HP
-- [ ] 預設滿甲狀態係 600 AP
-- [ ] 隻手 Model 係 CSO 女手
-- [ ] 跌落地下減血聲 (女)
-- [ ] 送火彈，冰彈，光彈
-- [ ] 火彈可以冰到 Nemesis同 G-Monster
-- [ ] 右鍵可以擊退任何喪屍
+- [ ] Pistol kills a zombie in one shot
+- [ ] Default full HP is 500
+- [ ] Default full armor is 600 AP
+- [ ] Hand model is the CSO female hand
+- [ ] Fall damage sound (female)
+- [ ] Gives fire, frost and flash grenades
+- [ ] Fire grenade can freeze Nemesis and G-Monster (text says "fire"; probably meant "frost", confirm)
+- [ ] Right-click knocks back any zombie
 
 ### N-1
 
-- [ ] 禁 E 用 RPG
-- [ ] 低過 1000 血會變 N2
-- [ ] RPG 彈藥要買
-- [ ] 左鍵係等於右鍵
-- [ ] 打牆，打人，打唔中既聲
-- [ ] 1000 AP 可以暴走
+- [ ] Disable the E key for the RPG
+- [ ] Below 1000 HP becomes N-2
+- [ ] RPG ammo must be bought
+- [ ] Left click is the same as right click
+- [ ] Sounds for hitting a wall, hitting a player, and missing
+- [ ] 1000 AP lets it go berserk
 
 ### N-2
 
-- [ ] 有機會一擊必殺
-- [ ] 左右鍵打
-- [ ] 打牆，打人，打唔中既聲
-- [ ] 1000 AP 可以暴走
+- [ ] Chance of a one-hit kill
+- [ ] Left and right click both attack
+- [ ] Sounds for hitting a wall, hitting a player, and missing
+- [ ] 1000 AP lets it go berserk
 
 ### G-1
 
-- [ ] 有機會一擊必殺
-- [ ] 打人係扣 AP 先
-- [ ] 低過 1000 血會變 G-2
-- [ ] 手既 Model，身既 Model
-- [ ] 受傷既聱
-- [ ] 送特製既 G-病毒屍彈
+- [ ] Chance of a one-hit kill
+- [ ] Hitting a player drains AP first
+- [ ] Below 1000 HP becomes G-2
+- [ ] Hand model and body model
+- [ ] Hurt sound
+- [ ] Gives special G-virus zombie grenades
 
 ### G-2
 
-- [ ] 扣既 AP 係其他屍仔既三倍
-- [ ] 打人係扣 AP 先
-- [ ] 低過 1000 血會變 G-3
-- [ ] 手既 Model，身既 Model
-- [ ] 受傷既聱
-- [ ] 人冇哂 AP 再打一下就會變屍仔
-- [ ] 送特製既 G 病毒屍彈
+- [ ] AP drain is 3x that of other zombies
+- [ ] Hitting a player drains AP first
+- [ ] Below 1000 HP becomes G-3
+- [ ] Hand model and body model
+- [ ] Hurt sound
+- [ ] When a human has no AP left, one more hit turns them into a zombie
+- [ ] Gives special G-virus zombie grenades
 
 ### G-3
 
-- [ ] 扣既 HP 係其他屍仔既三倍
-- [ ] 打人係同時扣 HP,AP
-- [ ] 手既 Model，身既 Model
-- [ ] 受傷既聱
-- [ ] 冇哂血直接死
-- [ ] 送特製既 G 病毒屍彈
+- [ ] HP drain is 3x that of other zombies
+- [ ] Hitting a player drains HP and AP at the same time
+- [ ] Hand model and body model
+- [ ] Hurt sound
+- [ ] Dies when HP runs out
+- [ ] Gives special G-virus zombie grenades
 
 ### Hunter
-- [ ] 識跳高，爬牆
+
+- [ ] Can jump high and climb walls
 - [ ] 400 HP
 
-### 速屍 (骨頭)
-- [ ] 行勁快
+### Fast zombie (bone)
+
+- [ ] Very fast
 - [ ] 400 HP
 
-### 血屍
-- [ ] 多血
+### Blood zombie
+
+- [ ] Lots of HP
 - [ ] 800 HP
 
-## 自加功能 (非Tig)
+## From the reference video (not in the repo yet)
 
-- [x] Weapon Dynamic Light (開槍有火光)
+Source: [Rtwg6HNA-qw](https://www.youtube.com/watch?v=Rtwg6HNA-qw), the ZM|biohazard trailer (`hk1.tig.hk:27021`). These are seen on screen or in the title card, not confirmed in code.
+
+- [ ] Human upgrade plugin (title card)
+- [ ] Ability point (SP) system (title card)
+- [ ] SP gain: 300 damage gives 1 SP; VIP needs 280 damage (chat tip)
+- [ ] Kill popups for "+SP" and "+EXP"; zombie levels seen from 44 to 148
+- [ ] Human classes shown: "Immune Leader" and "Special Forces Supporter"
+- [ ] Zombie class shown: "G-virus Monster"; G-1 and G-2 labels shown
+- [ ] Skill banner: "G-1 uses fatal strike"; alert "G-2 Detected"
+- [ ] Alert "Combiner Detected" (unclear what the Combiner is)
+- [ ] In-game shop with timed items, e.g. strong potion (1 hour)
+- [ ] `/vip` command for VIP details
+- [ ] Chat broadcast of other TIG servers' map and player counts
+- [ ] Broadcast granting 999 AP and removing poison (part of the text is unreadable)
+- [ ] HUD: HP 450 seen on a leader (TODO above says Leon starts at 600; check which tuning is right)
+
+## Custom features (not TiG)
+
+- [x] Weapon Dynamic Light (muzzle flash)
