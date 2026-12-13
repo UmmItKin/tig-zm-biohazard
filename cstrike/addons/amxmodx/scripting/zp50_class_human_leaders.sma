@@ -26,9 +26,9 @@ new const leon_name[] = "RPD Leon Kennedy"
 new const leon_info[] = "600 HP, frost/fire/flash"
 new const claire_name[] = "Claire Redfield"
 new const claire_info[] = "500 HP, frost/fire/flash"
-new const immune_name[] = "Immune Leader"
+new const immune_name[] = "免疫者 Leader"
 new const immune_info[] = "450 HP"
-new const supporter_name[] = "Special Forces Supporter"
+new const supporter_name[] = "特種部隊 Supporter"
 new const supporter_info[] = "350 HP"
 
 new g_hclass_leon, g_hclass_claire, g_hclass_immune, g_hclass_supporter

@@ -172,16 +172,18 @@ show_status(id)
 	ShowSyncHudMsg(id, g_hud_status, "HP: %d | SP: %d | ATK: %d%%^nLevel: %d | EXP: %d/%d", get_user_health(id), g_sp[id], 100 + g_atk[id] * UPGRADE_ATK, g_level[id], g_exp[id], exp_cap(g_level[id]))
 }
 
+// Trailer format: [商城] name 購買了 item
 shop_announce(id, const item[])
 {
 	new name[32]
 	get_user_name(id, name, charsmax(name))
-	client_print(0, print_chat, "[SHOP] %s bought %s", name, item)
+	client_print(0, print_chat, "[商城] %s 購買了 %s", name, item)
 }
 
 public cmd_vip(id)
 {
-	client_print(id, print_chat, "[TIG] %d damage per SP, VIP %d damage per SP.", floatround(SP_DAMAGE), floatround(SP_DAMAGE_VIP))
+	// Trailer's SP rule, in its own words
+	client_print(id, print_chat, "[系統提示] 造成 %d 點傷害能獲得 1 SP (VIP 只需造成 %d 點傷害)", floatround(SP_DAMAGE), floatround(SP_DAMAGE_VIP))
 	return PLUGIN_HANDLED
 }
 
@@ -209,7 +211,7 @@ public cmd_potion(id)
 
 	g_sp[id] -= POTION_COST
 	g_potion_until[id] = max(g_potion_until[id], get_systime()) + POTION_TIME
-	shop_announce(id, "Strong Potion (1 hour)")
+	shop_announce(id, "強力聚水 (1小時)")
 	show_status(id)
 	return PLUGIN_HANDLED
 }
@@ -224,7 +226,7 @@ public cmd_armor(id)
 
 	g_sp[id] -= ARMOR_COST
 	set_user_armor(id, ARMOR_TARGET)
-	shop_announce(id, "999 AP")
+	shop_announce(id, "重回 999 AP")
 	show_status(id)
 	return PLUGIN_HANDLED
 }
