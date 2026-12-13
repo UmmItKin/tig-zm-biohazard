@@ -4,8 +4,8 @@
 	-*- [ZP] Leader Weapons: Leon & Claire -*-
 	---------------------------------------------
 
-	Leon and Claire spawn with a USP and a shotgun (TODO.md). A USP hit one-shots
-	every zombie except the first zombie, as the owner asked for.
+	Leon and Claire spawn with an AK-47 and a Desert Eagle. A Desert Eagle hit
+	one-shots every zombie except the first zombie, as the owner asked for.
 
 ================================================================================*/
 
@@ -43,8 +43,8 @@ public zp_fw_core_spawn_post(id)
 	if (zp_core_is_zombie(id) || !is_leader(id))
 		return
 
-	give_item(id, "weapon_usp")
-	give_item(id, "weapon_m3")
+	give_item(id, "weapon_ak47")
+	give_item(id, "weapon_deagle")
 }
 
 public fw_TakeDamage_Pre(victim, inflictor, attacker, Float:damage, damage_type)
@@ -55,7 +55,7 @@ public fw_TakeDamage_Pre(victim, inflictor, attacker, Float:damage, damage_type)
 	if (zp_core_is_zombie(attacker) || !zp_core_is_zombie(victim) || zp_core_is_first_zombie(victim))
 		return HAM_IGNORED
 
-	if (!is_leader(attacker) || get_user_weapon(attacker) != CSW_USP)
+	if (!is_leader(attacker) || get_user_weapon(attacker) != CSW_DEAGLE)
 		return HAM_IGNORED
 
 	// ponytail: damage set to 9999 instead of reading zombie HP. Still kills after ZP zombie defense (0.75): 9999 x 0.75 is far above any zombie HP.
