@@ -1,11 +1,12 @@
 /*================================================================================
 
 	---------------------------------------------
-	-*- [ZP] Leader Weapons: Leon & Claire -*-
+	-*- [ZP] Leader Weapons: Leon, Claire & Ada -*-
 	---------------------------------------------
 
-	Leon and Claire spawn with an AK-47 and a Desert Eagle. A Desert Eagle hit
-	one-shots every zombie except the first zombie, as the owner asked for.
+	Leon, Claire and Ada spawn with an AK-47 and a Desert Eagle. A Desert Eagle
+	hit one-shots every zombie except the first zombie, as the owner asked for.
+	Ada's loadout is a guess, the trailer does not show it.
 
 ================================================================================*/
 
@@ -16,7 +17,7 @@
 #include <zp50_core>
 #include <zp50_class_human>
 
-new g_hclass_leon, g_hclass_claire
+new g_hclass_leon, g_hclass_claire, g_hclass_ada
 
 public plugin_init()
 {
@@ -30,12 +31,13 @@ public plugin_cfg()
 {
 	g_hclass_leon = zp_class_human_get_id("RPD Leon Kennedy")
 	g_hclass_claire = zp_class_human_get_id("Claire Redfield")
+	g_hclass_ada = zp_class_human_get_id("Ada Wong")
 }
 
 bool:is_leader(id)
 {
 	new classid = zp_class_human_get_current(id)
-	return classid == g_hclass_leon || classid == g_hclass_claire
+	return classid == g_hclass_leon || classid == g_hclass_claire || classid == g_hclass_ada
 }
 
 public zp_fw_core_spawn_post(id)
