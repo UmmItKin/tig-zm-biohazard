@@ -9,7 +9,7 @@
 	- N-2 and G-1: a chance to one-shot a human.
 	- G-2: AP damage x3. A human with no AP left is infected on the next hit.
 	- G-3: HP damage x3.
-	Next-stage HP reset, the chance, and where the multipliers apply are
+	The chance and where the multipliers apply are
 	guesses. Models, sounds and RPG are not written.
 
 ================================================================================*/
